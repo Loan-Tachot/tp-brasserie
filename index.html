@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BieroScope</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="./js/main.js" type="module"></script>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#6E4211" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <p>Catalogue documentaire</p>
+        <h1>BieroScope</h1>
+        <p>Explorez les fiches du catalogue Punk API.</p>
+      </header>
+      <form id="recherche-form">
+        <label for="nom">Nom à rechercher</label>
+        <input id="nom" name="nom" placeholder="Ex. : punk" />
+        <button type="submit">Rechercher</button>
+      </form>
+      <nav aria-label="Actions du catalogue">
+        <button id="actualiser" type="button">Actualiser depuis l’API</button>
+        <button id="aleatoire" type="button">Fiche au hasard</button>
+      </nav>
+      <p id="statut" role="status" aria-live="polite"></p>
+      <form id="ajout-form">
+        <label for="nouveau-nom">Ajouter une bière locale</label>
+        <input
+          id="nouveau-nom"
+          name="nouveau-nom"
+          required
+          placeholder="Nom de la bière"
+        />
+        <label for="nouvelle-description">Description</label>
+        <textarea
+          id="nouvelle-description"
+          name="description"
+          placeholder="Description"
+        ></textarea>
+        <button type="submit">Enregistrer localement</button>
+      </form>
+      <section id="catalogue" aria-label="Fiches du catalogue"></section>
+    </main>
+  </body>
+</html>
