@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brewmaster_brown">#6E4211</color>
+    <color name="brewmaster_amber">#D28A24</color>
+    <color name="brewmaster_background">#F7F3EA</color>
+    <color name="brewmaster_foam">#FFF9E8</color>
+</resources>

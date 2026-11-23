@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BrewMaster" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:colorAccent">@color/brewmaster_amber</item>
+        <item name="android:navigationBarColor">@color/brewmaster_background</item>
+        <item name="android:statusBarColor">@color/brewmaster_brown</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
